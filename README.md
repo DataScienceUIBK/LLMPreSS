@@ -19,9 +19,9 @@ With prebuilt, compressed FAISS indexes, LLMPreSS makes large-scale semantic ret
 > [!NOTE]
 > **LLMPreSS is a growing, community-driven research resource.**
 >
-> We have already expanded beyond the three training corpora evaluated in our accompanying paper by adding NanoChat. We plan to support more LLM training corpora based on community requests, data availability, and available computational and storage resources.
+> Since completing the experiments reported in our accompanying paper, we have expanded LLMPreSS by adding **NanoChat**. We plan to support more LLM training corpora based on community requests, data availability, and available computational resources.
 >
-> Building and hosting billion-scale semantic indexes requires substantial computational and storage resources. If you find LLMPreSS useful, consider giving the repository a ⭐, sharing it with other researchers, or contributing to its development. Your support helps us demonstrate community demand and secure additional computational resources to expand and improve LLMPreSS.
+> Building and hosting billion-scale semantic indexes requires substantial computational and storage resources. If you find LLMPreSS useful, consider giving the repository a ⭐, sharing it with other researchers, or contributing to its development. Your support helps us demonstrate community demand and strengthens our case for securing additional infrastructure to expand and improve LLMPreSS.
 >
 > 💡 [Suggest a new corpus, contribute, or get in touch](https://github.com/DataScienceUIBK/LLMPreSS/issues).
 
