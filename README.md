@@ -18,13 +18,6 @@ With prebuilt, compressed FAISS indexes, LLMPreSS makes large-scale semantic ret
 
 ---
 
-> [!WARNING]
-> This repository is temporarily hosted here to preserve anonymity during the review process. Upon publication, it will be transferred to the official GitHub page of the Data Science Group at the University of Innsbruck.
->
-> All rights to this repository and its entire contents, including but not limited to source code, scripts, datasets, indexed files, documentation, configurations, models, and all other associated materials, are reserved by the Data Science Group at the University of Innsbruck. Unauthorized use, reproduction, modification, or redistribution of any part of this repository is prohibited without prior written permission.
->
-> **© Data Science Group, University of Innsbruck. All rights reserved.**
-
 <a id="why-llmpress"></a>
 
 ## ✨ Why LLMPreSS?
@@ -149,8 +142,7 @@ includes pretraining and instruction-tuning data for
 [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct), excluding
 DPO and RL data. The NanoChat index covers the documented ClimbMix training
 shards, midtraining sources, and supervised fine-tuning sources for
-[Gaggle NanoChat IFT](https://huggingface.co/castorini/gaggle-nanochat-ift-climbmix-20261031). It excludes the ClimbMix validation shard. The instruction data
-follows the published recipe, whose exact source revisions were not reported.
+[Gaggle NanoChat IFT](https://huggingface.co/castorini/gaggle-nanochat-ift-climbmix-20261031). It excludes the ClimbMix validation shard. The instruction data follows the published recipe, whose exact source revisions were not reported. NanoChat is provided as an additional collection and is not included in the experimental evaluation reported in the accompanying paper.
 
 - **📦 Compact:** Prioritizes a smaller index footprint for personal-computer use.
 - **🎯 Quality:** Uses a higher-fidelity index configuration, trading additional storage for improved retrieval quality.
@@ -331,6 +323,16 @@ Outputs are placed under `dist/`. The wheel includes the library and package met
 ```
 
 </details>
+
+## Maintenance and Availability
+
+LLMPreSS is maintained by the Data Science Group at the University of Innsbruck. We aim to ensure the continued availability of the hosted passage API and downloadable semantic indexes.
+
+Software updates and index revisions will be documented through GitHub releases and Hugging Face repository revisions. Users can report issues, request features, and provide feedback through the [GitHub issue tracker](https://github.com/DataScienceUIBK/LLMPreSS/issues).
+
+## 📄 License
+
+The LLMPreSS software and indexes are released under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenses, respectively. Retrieved passages retain their original licensing terms.
 
 ---
 
