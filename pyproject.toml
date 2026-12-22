@@ -11,8 +11,8 @@ requires-python = ">=3.10"
 dynamic = ["dependencies"]
 
 [project.urls]
-Repository = "https://github.com/my-unknown-account/LLMPreSS"
-Issues = "https://github.com/my-unknown-account/LLMPreSS/issues"
+Repository = "https://github.com/DataScienceUIBK/LLMPreSS"
+Issues = "https://github.com/DataScienceUIBK/LLMPreSS/issues"
 
 [project.scripts]
 llmpress = "llmpress.semantic_search:main"

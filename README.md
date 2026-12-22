@@ -4,7 +4,7 @@
 
 # <ins>LLM</ins> <ins>Pre</ins>training <ins>S</ins>emantic <ins>S</ins>earch
 
-<p align="center"><a href="https://colab.research.google.com/github/my-unknown-account/LLMPreSS/blob/main/notebooks/interactive_search.ipynb"><img src="https://img.shields.io/badge/Try_in-Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Try in Google Colab" /></a>&nbsp;<a href="https://huggingface.co/collections/JamshidJDMY/llmpress"><img src="https://img.shields.io/badge/🤗_Hugging_Face-Indexes-FFD21E?style=flat-square" alt="Hugging Face indexes" /></a>&nbsp;<a href="#quick-start"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" /></a>&nbsp;<a href="pyproject.toml"><img src="https://img.shields.io/badge/v0.1.0-8B5CF6?style=flat-square" alt="Version 0.1.0" /></a></p>
+<p align="center"><a href="https://colab.research.google.com/github/DataScienceUIBK/LLMPreSS/blob/main/notebooks/interactive_search.ipynb"><img src="https://img.shields.io/badge/Try_in-Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Try in Google Colab" /></a>&nbsp;<a href="https://huggingface.co/collections/JamshidJDMY/llmpress"><img src="https://img.shields.io/badge/🤗_Hugging_Face-Indexes-FFD21E?style=flat-square" alt="Hugging Face indexes" /></a>&nbsp;<a href="#quick-start"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" /></a>&nbsp;<a href="pyproject.toml"><img src="https://img.shields.io/badge/v0.1.0-8B5CF6?style=flat-square" alt="Version 0.1.0" /></a></p>
 
 **[🚀 Quick start](#quick-start)** · **[✨ Why LLMPreSS?](#why-llmpress)** · **[🧠 How it works](#how-it-works)** · **[📚 Indexes](#indexes-and-editions)** · **[🐍 Python API](#python-api)** · **[⚙️ Configuration](#configuration)**
 
@@ -60,7 +60,7 @@ Semantic retrieval opens up research questions that exact lexical matches alone 
 ### ① Install
 
 ```bash
-git clone https://github.com/my-unknown-account/LLMPreSS.git
+git clone https://github.com/DataScienceUIBK/LLMPreSS.git
 cd LLMPreSS
 python -m pip install .
 ```
@@ -95,7 +95,7 @@ python notebooks/example_search.py
 
 **Don't want to install LLMPreSS or download large indexes onto your own computer?** Run everything in **Google Colab**, directly from your browser. The index files are downloaded to the **Colab runtime**, not your laptop.
 
-**[🚀 Open the interactive notebook in Google Colab](https://colab.research.google.com/github/my-unknown-account/LLMPreSS/blob/main/notebooks/interactive_search.ipynb)**
+**[🚀 Open the interactive notebook in Google Colab](https://colab.research.google.com/github/DataScienceUIBK/LLMPreSS/blob/main/notebooks/interactive_search.ipynb)**
 
 The notebook automatically **installs LLMPreSS**, downloads the **selected corpus index and matching BGE encoder** to the Colab environment, and lets you **enter semantic queries and explore ranked passages and source metadata**. You can also export results to JSON.
 
@@ -342,6 +342,6 @@ Outputs are placed under `dist/`. The wheel includes the library and package met
 &nbsp; · &nbsp;
 <a href="notebooks/interactive_search.ipynb"><strong>🚀 Try the notebook</strong></a>
 &nbsp; · &nbsp;
-<a href="https://github.com/my-unknown-account/LLMPreSS/issues"><strong>💬 Report an issue</strong></a>
+<a href="https://github.com/DataScienceUIBK/LLMPreSS/issues"><strong>💬 Report an issue</strong></a>
 
 </div>
